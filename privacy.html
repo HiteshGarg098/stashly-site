@@ -10,7 +10,7 @@
 <main>
 <nav><a href="./">Support</a><a href="privacy.html">Privacy Policy</a></nav>
 <h1>Privacy Policy</h1>
-<p class="muted">Last updated: 20 December 2026</p>
+<p class="muted">Last updated: 24 December 2026</p>
 <p>Stashly is a bookmark manager that keeps your library on your iPhone. This policy explains what Stashly stores, what it sends over the internet, and why.</p>
 
 <h2>The short version</h2>
@@ -18,42 +18,59 @@
 <li><strong>No account.</strong> You don't sign up or sign in.</li>
 <li><strong>No Stashly servers.</strong> Your library is never uploaded to us. We can't see what you save.</li>
 <li><strong>No analytics, no ads, no tracking.</strong> Stashly contains no third-party SDKs.</li>
-<li><strong>Internet use is limited to link previews.</strong> To show a title, picture and article text for a link you saved, Stashly loads that link, as a browser would.</li>
+<li><strong>Internet use is limited to link previews, unless you turn on AI with your own key.</strong> To show a title, picture and article text for a link you saved, Stashly loads that link, as a browser would.</li>
+<li><strong>AI summaries are off until you choose one.</strong> Apple Intelligence runs on your iPhone. If you add your own OpenAI or Anthropic key and agree, the text of the items you summarise is sent to that company.</li>
 </ul>
 
 <h2>What Stashly stores on your iPhone</h2>
-<p>Everything below stays on your device, inside storage shared only by the Stashly app and its Share Sheet extension:</p>
+<p>Everything below is kept on your device, inside storage shared only by the Stashly app and its Share Sheet extension:</p>
 <ul>
 <li>the links, text, images and files you save, and copies of shared images and files;</li>
 <li>the titles, descriptions, preview pictures and article text Stashly fetches for links;</li>
 <li>your categories, tags, collections and notes;</li>
-<li>your settings, such as Appearance.</li>
+<li>AI summaries, key points, names and suggested searches, if you turn AI summaries on;</li>
+<li>the data that makes search by meaning work, which is made on your iPhone;</li>
+<li>your settings, such as Appearance, and when you agreed to use an outside AI.</li>
 </ul>
+<p>If you add your own AI key, it is kept in the iPhone's Keychain on that device only.</p>
 <p>Your library is included in your iPhone's own backups (iCloud Backup or a computer backup) if you have them turned on. Apple handles those backups under its own privacy policy. Stashly does not sync your library between devices.</p>
 
 <h2>What Stashly sends over the internet, and to whom</h2>
 <p>The Share Sheet extension never uses the internet: saving is entirely on your device.</p>
-<p>The Stashly app uses the internet only to build previews of web links you saved, while it is open or briefly in the background (Background App Refresh, which you can turn off in iOS Settings):</p>
+<p>Unless you add your own AI key (see below), the Stashly app uses the internet only to build previews of web links you saved, while it is open or briefly in the background (Background App Refresh, which you can turn off in iOS Settings):</p>
 <ul>
 <li><strong>The website you saved.</strong> Stashly requests the page and its preview picture. Like any web request, the website sees your IP address and the page address. Stashly sends no cookies, no account details and no identifier, and it never signs in.</li>
 <li><strong>Public preview services for some platforms.</strong> For YouTube, X and Reddit links, Stashly asks the platform's public preview (oEmbed) service, sending the link you saved.</li>
 <li><strong>Apple.</strong> When a page provides no preview, Stashly may use Apple's LinkPresentation framework, which loads the link on your device.</li>
 </ul>
 <p>For ordinary public web pages, Stashly keeps the readable article text on your device so you can search it. It does not do this for social, video or shopping platforms, for pages that ask apps not to keep a copy (<code>noarchive</code>), or for pages marked as subscriber-only.</p>
-<p>Text, images and files you share into Stashly are never sent anywhere.</p>
+<p>Images and files you share into Stashly are never sent anywhere. Text you share is sent only if you turn on AI summaries with your own key.</p>
+
+<h2>AI summaries</h2>
+<p>AI summaries are optional and off by default. You choose who writes them in Settings → AI Summaries.</p>
+<ul>
+<li><strong>Apple Intelligence</strong> runs on your iPhone. Stashly sends nothing over the internet for it.</li>
+<li><strong>Your own OpenAI or Anthropic key.</strong> Before anything is sent, Stashly shows which company receives the text and what is sent, and asks you to agree.
+<ul>
+<li><strong>Sent:</strong> the item's title, site name, description, and its article text or the text you shared, together with your key and Stashly's standard list of category names. If "Summarise automatically" is on, this happens for each new item you save.</li>
+<li><strong>Never sent:</strong> your notes, tags, collections, the names of categories you made, photos, files, and items you don't summarise.</li>
+<li>The text goes straight from your iPhone to that company, not through us. Its terms and privacy policy apply, including how long it keeps the text: <a href="https://openai.com/policies/privacy-policy/">OpenAI</a>, <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>.</li>
+<li><strong>Stopping:</strong> choose another option, or remove the key, in Settings → AI Summaries. Nothing more is sent. To delete text already sent, contact that company.</li>
+</ul></li>
+</ul>
 
 <h2>Exporting and deleting your data</h2>
 <ul>
-<li><strong>Export:</strong> Settings → Export Library… saves every item's link, title, description, category, tags, collections and note as a JSON file you can keep or move. Stored images and files aren't included in that file.</li>
-<li><strong>Delete an item:</strong> its content, preview, article text, notes, tags, collection membership and stored files are removed. A minimal record remains on the device: an internal ID, the item type and dates, with no link or content. It exists so a future sync feature can tell other devices about the deletion.</li>
-<li><strong>Delete everything:</strong> deleting the Stashly app removes all of its data from your iPhone, though not from any backups you made.</li>
+<li><strong>Export:</strong> Settings → Export Library… saves every item's link, title, description, category, tags, collections, note and AI summary as a JSON file you can keep or move. Stored images and files aren't included in that file, and neither is your AI key.</li>
+<li><strong>Delete an item:</strong> its content, preview, article text, AI summary, notes, tags, collection membership and stored files are removed. A minimal record remains on the device: an internal ID, the item type and dates, with no link or content. It exists so a future sync feature can tell other devices about the deletion.</li>
+<li><strong>Delete everything:</strong> deleting the Stashly app removes all of its data from your iPhone, though not from any backups you made. iOS may keep an AI key in the Keychain after an app is deleted, so use Remove Key first; if you reinstall Stashly, it clears any key left behind.</li>
 </ul>
 
 <h2>Children</h2>
 <p>Stashly is not directed at children and does not knowingly collect personal information from anyone.</p>
 
 <h2>Changes</h2>
-<p>If a future version changes what Stashly sends over the internet, for example an optional AI feature, this policy will be updated before that version is released. Any such feature will ask for your consent first and name the provider involved.</p>
+<p>If a future version changes what Stashly sends over the internet, this policy will be updated before that version is released. Stashly will always ask before sending your content to a new company, and name it.</p>
 
 <h2>Contact</h2>
 <p>Questions about this policy: <a href="mailto:hitesh.garg098@gmail.com?subject=Stashly%20privacy">hitesh.garg098@gmail.com</a></p>
